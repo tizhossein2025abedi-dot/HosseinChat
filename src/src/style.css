@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #101827;
+  color: white;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+input:focus {
+  outline: 2px solid #60a5fa;
+}
+
+::placeholder {
+  color: #94a3b8;
+}
